@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# ChromaDB local vector store (VERY IMPORTANT)
+chroma_db/
+*.sqlite3
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Ollama / model caches (if any local storage appears)
+ollama/
+
+# Jupyter notebooks checkpoints (if used later)
+.ipynb_checkpoints/
